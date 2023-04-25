@@ -35,6 +35,12 @@ if 5>2:
 ***
 2 - Exercicios de programação 1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números Resposta:
 
-print("Bem vindo ao multiplicador") num1=(input("digite um número inteiro:")) num2=(input("digite outro número inteiro:")) x1=int(num1) x2=int(num2) result=x1*x2 print("O resultado da multiplicação é:",result)
+print("bem vindo ao multiplicador")
+num1=(input("digite um numero inteiro:"))
+num2=(input("digite outro numero inteiro:"))
+x1=int(num1)
+x2=int(num2)
+result=x1*x2
+print("o resultado da multiplicação é:",result)
 
-
+https://github.com/thaythay21/cadernopython/wiki/Home/_edit
